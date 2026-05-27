@@ -12,5 +12,21 @@ Remember, it's self-paced so feel free to take a break! ☕️
 
 ---
 
+## Backend tests
+
+FastAPI backend tests live in the `tests/` directory and use `pytest` with `fastapi.testclient.TestClient`.
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run tests:
+
+```bash
+pytest
+```
+
 &copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
 
